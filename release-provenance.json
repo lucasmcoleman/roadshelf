@@ -1,0 +1,26 @@
+{
+  "project": "RoadShelf",
+  "applicationId": "io.github.lucasmcoleman.absorbautomotive",
+  "versionName": "1.15.1",
+  "versionCode": 317,
+  "upstream": "https://github.com/pounat/absorb",
+  "upstreamCommit": "2356e39520e810be6fde2b838cb49e29e8d6ca5c",
+  "flutter": {
+    "version": "3.47.0",
+    "frameworkRevision": "4cf24164269a5ebf0c16a028a00727d0e77bbb05",
+    "engineRevision": "5f77625673",
+    "dartVersion": "3.13.0"
+  },
+  "build": {
+    "flavor": "automotive",
+    "mode": "release",
+    "dartDefines": ["AUTOMOTIVE_BUILD=true", "PLAYSTORE_BUILD=true"],
+    "enableImpeller": false,
+    "abis": ["arm64-v8a", "armeabi-v7a", "x86_64"],
+    "signerCertificateSha256": "433f76a4b73fdc3f0793d9d115a0194b5e729233033eced887759af265c0efff"
+  },
+  "binarySha256": {
+    "apk": "777891FBF11AC835BC7AB51A9E2F9247A856AE22B2EBC99A1230814BCF6FE90A",
+    "aab": "FB61F5FA6FF58177625B6A8D4C83CF956FC51ECBAA0F8A6F4E5A0537D22CDB26"
+  }
+}
